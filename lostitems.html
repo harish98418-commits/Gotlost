@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lost Items | RMD-GOTLOST</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font Awesome -->
+  <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="foundForm.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Tangerine">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Monoton&family=Montserrat:ital,wght@0,200;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    header.navbar {
+      height: 70px;
+      background-color: #2f3542;
+      display: flex;
+      align-items: center;
+      padding: 0 40px;
+    }
+
+    .nav-left {
+      color: #fff;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .nav-center {
+      display: flex;
+      gap: 40px;
+      margin: auto;
+    }
+
+    .nav-center a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px;
+      letter-spacing: 2px;
+      font-weight: 500;
+    }
+
+    .nav-center a:hover {
+      color: #1e90ff;
+    }
+
+    .nav-right a {
+      color: #cfd3d8;
+      font-size: 15px;
+      text-decoration: none;
+    }
+
+    .nav-right i {
+      margin-right: 6px;
+    }
+
+    /* PAGE TITLE */
+    .page-title {
+      text-align: center;
+      margin: 70px 0 30px;
+    }
+
+    .page-title h1 {
+      font-size: 36px;
+      color: #2f3542;
+      margin-bottom: 10px;
+    }
+
+    .page-title p {
+      color: #666;
+      font-size: 15px;
+    }
+
+    /* ITEMS GRID */
+    .items-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      padding: 0 80px 60px;
+    }
+
+    .item-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+      padding: 20px;
+      transition: 0.3s ease;
+    }
+
+    .item-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .item-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .item-card h3 {
+      margin: 15px 0 8px;
+      color: #2f3542;
+      font-size: 20px;
+    }
+
+    .item-card p {
+      font-size: 14px;
+      color: #555;
+      margin: 4px 0;
+    }
+
+    .contact-btn {
+      margin-top: 12px;
+      display: inline-block;
+      padding: 9px 14px;
+      background-color: #1e90ff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .contact-btn:hover {
+      background-color: #0f6cd4;
+    }
+
+    @media (max-width: 768px) {
+      .nav-center {
+        display: none;
+      }
+      .items-container {
+        padding: 0 30px 50px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top px-4">
+  
+  <a class="navbar-brand font-weight-bold" href="../index.html">
+    rmd-gotLost
+  </a>
+
+  <button class="navbar-toggler" type="button" data-toggle="collapse"
+    data-target="#navbarSupportedContent">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+    <ul class="navbar-nav mx-auto text-uppercase">
+      <li class="nav-item px-2">
+        <a class="nav-link" href="../index.html">Home</a>
+      </li>
+
+      <li class="nav-item px-2">
+        <a class="nav-link" href="lostForm.html">Lost</a>
+      </li>
+
+      <li class="nav-item px-2">
+        <a class="nav-link active" href="foundForm.html">Found</a>
+      </li>
+
+      <li class="nav-item px-2">
+        <a class="nav-link" href="lostitems.html">Lost Items</a>
+      </li>
+
+      <li class="nav-item px-2">
+        <a class="nav-link" href="../about_us.html">About</a>
+      </li>
+
+      <li class="nav-item px-2">
+        <a class="nav-link" href="contactus.html">Contact</a>
+      </li>
+    </ul>
+
+    <a href="../register.html" class="text-white">
+      <i class="fas fa-user signin grow"></i> SignIn
+    </a>
+
+  </div>
+</nav>
+
+
+  <!-- PAGE TITLE -->
+  <div class="page-title">
+    <h1>Lost Items</h1>
+    <p>Here are the recently reported lost items.</p>
+  </div>
+
+<!-- ITEMS -->
+<div class="items-container" id="itemsContainer"></div>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+  import { getFirestore, collection, onSnapshot, query, orderBy }
+    from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+
+  // 🔥 Firebase config
+  const firebaseConfig = {
+    apiKey: "AIzaSyDj5NpVIUBMJbWq1GCTmCT5Rr0Sa1IH8YU",
+    authDomain: "gotlost-e9a53.firebaseapp.com",
+    projectId: "gotlost-e9a53",
+    messagingSenderId: "638288022547",
+    appId: "1:638288022547:web:9063ade5d6ece90ab9c3e6"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  const itemsContainer = document.getElementById("itemsContainer");
+
+  // 🔥 Real-time Firestore listener
+  const q = query(collection(db, "foundItems"), orderBy("createdAt", "desc"));
+
+  onSnapshot(q, (snapshot) => {
+    itemsContainer.innerHTML = "";
+
+    snapshot.forEach(doc => {
+      const d = doc.data();
+
+      itemsContainer.innerHTML += `
+        <div class="item-card">
+          <img src="${d.imageUrl}" alt="Item Image">
+          <h3>${d.item}</h3>
+          <p><strong>Location:</strong> ${d.location || "Unknown"}</p>
+          <p><strong>Date:</strong> ${d.date}</p>
+          <p><strong>Description:</strong> ${d.message || "No description"}</p>
+          ${d.phone ? `
+  <a 
+    href="https://wa.me/91${d.phone}" 
+    class="contact-btn"  
+    target="_blank">
+    Contact Owner
+  </a>
+` : `
+  <a 
+    href="mailto:${d.email}" 
+    class="contact-btn">
+    Contact Owner
+  </a>
+`}
+
+
+        </div>
+      `;
+    });
+  });
+</script>
+
+
+</body>
+</html>
